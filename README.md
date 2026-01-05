@@ -11,6 +11,10 @@ Manifest (disc-local)
 
 No cross-disc dependencies
 
+Requirements:
+
+sudo apt install -y zstd par2 openssl coreutils tar
+
 Usage:
 
 ./immich_bluray_archive.sh 'Immich-Go Export Directory' 'output folder'
